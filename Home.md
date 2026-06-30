@@ -14,9 +14,9 @@
 | 💬 실시간 채팅 | WebSocket 기반 실시간 메시지 송수신, 응원 활동 지표        |
 | 🔔 스마트 알림 | 예매 완료, 경기 시작 등 주요 이벤트 실시간 알림 (SSE, Email) |
 
-<p align="center">
+
   <img width="700" height="500" alt="시연_배속_움짤" src="https://github.com/user-attachments/assets/d11d2dd0-6b99-4428-8b7a-7a89d8950db3" />
-</p>
+
 
 <br />
 
